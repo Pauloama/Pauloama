@@ -76,7 +76,7 @@ My work focuses on **moving AI models out of notebooks and into production softw
     </td>
     <td width="50%" valign="top">
       <strong>04 · <a href="https://github.com/Pauloama/conflito-agendas">Absence &amp; Schedule Conflict Engine</a></strong><br/>
-      <sub><code>SIT SENAI · Production API &amp; Web</code> &nbsp;·&nbsp; <a href="https://github.com/Pauloama/conflito-agendas">Repository ↗</a></sub>
+      <sub><code>SIT SENAI · Production API &amp; Web</code> &nbsp;·&nbsp;</sub>
       <br/><br/>
       Full-stack absence management platform preventing scheduling conflicts across critical project staff. Engineered with <strong>ASP.NET Core (.NET 10)</strong>, EF Core, and PostgreSQL featuring an automated Brazilian CLT vacation rules engine, Zero-PII LGPD design, 6 Architecture Decision Records (ADRs), <strong>xUnit</strong> tests, and a React/TypeScript/MUI dashboard.
       <br/><br/>
