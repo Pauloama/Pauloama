@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="38" viewBox="0 0 1200 38" fill="none" role="img" aria-label="01 · SISTEMAS EM DESTAQUE">
+  <circle cx="6" cy="20" r="4" fill="#00E5FF"/>
+  <text x="18" y="24" fill="#F8FAFC" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2">01 · SISTEMAS EM DESTAQUE</text>
+  <line x1="220" y1="20" x2="884" y2="20" stroke="#1E293B" stroke-width="1"/>
+  <text x="1196" y="24" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">CLIQUE EM UM CARD PARA ABRIR O REPO OU LAB ↗</text>
+</svg>

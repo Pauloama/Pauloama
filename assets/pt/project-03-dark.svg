@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="254" viewBox="0 0 590 254" fill="none" role="img" aria-label="SAM-Training">
+  <rect x="0.75" y="0.75" width="588.5" height="252.5" rx="16" fill="#0B1324" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="26" y="1" width="84" height="3" rx="1.5" fill="#00E5FF"/>
+  <circle cx="31" cy="34" r="3.5" fill="#00E5FF"/>
+  <text x="42" y="37.5" fill="#00E5FF" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.9">03 · OPEN SOURCE · PLATAFORMA DE FINE-TUNING</text>
+  <text x="564" y="37.5" text-anchor="end" fill="#00E5FF" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.6">REPOSITÓRIO ↗</text>
+  <text x="26" y="72" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" letter-spacing="-0.2">SAM-Training</text>
+  <text x="26" y="104" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" font-weight="400">Ecossistema distribuído web e mobile para gestão de datasets de</text>
+  <text x="26" y="125" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" font-weight="400">imagem, fine-tuning em PyTorch de modelo de segmentação e</text>
+  <text x="26" y="146" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" font-weight="400">classificação guiado por prompts (SAM 3) e inferência assíncrona</text>
+  <text x="26" y="167" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" font-weight="400">via API REST .NET 10, worker Python, React e React Native.</text>
+  <line x1="26" y1="192" x2="564" y2="192" stroke="#1E293B" stroke-width="1"/>
+  <rect x="26.0" y="206" width="66.5" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="59.2" y="223" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="500">.NET 10</text>
+  <rect x="100.5" y="206" width="66.5" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="133.8" y="223" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="500">PyTorch</text>
+  <rect x="175.0" y="206" width="53.2" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="201.6" y="223" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="500">SAM 3</text>
+  <rect x="236.2" y="206" width="86.4" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="279.4" y="223" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="500">React / RN</text>
+  <rect x="330.6" y="206" width="59.9" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="360.6" y="223" text-anchor="middle" fill="#E2E8F0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="500">Docker</text>
+</svg>

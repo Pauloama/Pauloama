@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="284" viewBox="0 0 1200 284" fill="none" role="img" aria-label="02 · TECHNICAL STACK">
+  <rect x="0.75" y="0.75" width="1198.5" height="282.5" rx="16" fill="#0B1324" stroke="#1E293B" stroke-width="1.5"/>
+  <circle cx="32" cy="32" r="4" fill="#00E5FF"/>
+  <text x="44" y="36" fill="#F8FAFC" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">02 · TECHNICAL STACK</text>
+  <text x="1174" y="36" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">CORE ENGINEERING TOOLING BY DOMAIN</text>
+  <line x1="26" y1="50" x2="1174" y2="50" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="34" cy="83" r="4" fill="#10B981"/>
+  <text x="48" y="87.5" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700">Back-end &amp; Arch</text>
+  <rect x="232.0" y="70" width="35.5" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="249.8" y="87" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">C#</text>
+  <rect x="275.5" y="70" width="82.9" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="316.9" y="87" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">.NET 8/10</text>
+  <rect x="366.4" y="70" width="103.2" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="418.0" y="87" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">ASP.NET Core</text>
+  <rect x="477.6" y="70" width="69.4" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="512.3" y="87" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">EF Core</text>
+  <rect x="555.0" y="70" width="89.6" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="599.8" y="87" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">Clean Arch</text>
+  <rect x="652.6" y="70" width="55.8" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="680.5" y="87" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">SOLID</text>
+  <rect x="716.4" y="70" width="55.8" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="744.3" y="87" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">xUnit</text>
+  <rect x="780.2" y="70" width="89.6" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="825.0" y="87" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">JWT Bearer</text>
+  <rect x="877.8" y="70" width="49.1" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="902.3" y="87" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">ADRs</text>
+  <line x1="26" y1="110" x2="1174" y2="110" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="34" cy="137" r="4" fill="#00E5FF"/>
+  <text x="48" y="141.5" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700">AI, Vision &amp; NLP</text>
+  <rect x="232.0" y="124" width="62.6" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="263.3" y="141" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">Python</text>
+  <rect x="302.6" y="124" width="69.4" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="337.3" y="141" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">PyTorch</text>
+  <rect x="380.0" y="124" width="89.6" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="424.8" y="141" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">ExecuTorch</text>
+  <rect x="477.6" y="124" width="82.9" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="519.1" y="141" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">SAM 2 / 3</text>
+  <rect x="568.5" y="124" width="62.6" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="599.8" y="141" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">OpenCV</text>
+  <rect x="639.1" y="124" width="89.6" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="683.9" y="141" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">TensorFlow</text>
+  <rect x="736.7" y="124" width="103.2" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="788.3" y="141" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">Hugging Face</text>
+  <rect x="847.9" y="124" width="82.9" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="889.4" y="141" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">BERTimbau</text>
+  <rect x="938.8" y="124" width="82.9" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="980.3" y="141" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">CNN / ViT</text>
+  <line x1="26" y1="164" x2="1174" y2="164" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="34" cy="191" r="4" fill="#3B82F6"/>
+  <text x="48" y="195.5" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700">Frontend &amp; Mobile</text>
+  <rect x="232.0" y="178" width="55.8" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="259.9" y="195" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">React</text>
+  <rect x="295.8" y="178" width="103.2" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="347.4" y="195" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">React Native</text>
+  <rect x="407.0" y="178" width="49.1" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="431.6" y="195" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">Expo</text>
+  <rect x="464.1" y="178" width="89.6" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="508.9" y="195" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">TypeScript</text>
+  <rect x="561.7" y="178" width="49.1" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="586.2" y="195" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">Vite</text>
+  <rect x="618.8" y="178" width="96.4" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="667.0" y="195" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">Material UI</text>
+  <rect x="723.2" y="178" width="55.8" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="751.1" y="195" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">Figma</text>
+  <line x1="26" y1="218" x2="1174" y2="218" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="34" cy="245" r="4" fill="#A855F7"/>
+  <text x="48" y="249.5" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="700">Data, Cloud &amp; Ops</text>
+  <rect x="232.0" y="232" width="89.6" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="276.8" y="249" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">PostgreSQL</text>
+  <rect x="329.6" y="232" width="89.6" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="374.4" y="249" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">SQL Server</text>
+  <rect x="427.2" y="232" width="62.6" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="458.5" y="249" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">SQLite</text>
+  <rect x="497.8" y="232" width="62.6" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="529.1" y="249" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">Docker</text>
+  <rect x="568.4" y="232" width="42.3" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="589.6" y="249" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">AWS</text>
+  <rect x="618.7" y="232" width="89.6" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="663.5" y="249" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">Oracle OCI</text>
+  <rect x="716.3" y="232" width="55.8" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="744.2" y="249" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">Azure</text>
+  <rect x="780.1" y="232" width="116.7" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="838.5" y="249" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">Power Automate</text>
+  <rect x="904.8" y="232" width="42.3" height="26" rx="7" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
+  <text x="926.0" y="249" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">Git</text>
+</svg>

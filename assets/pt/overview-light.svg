@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="152" viewBox="0 0 1200 152" fill="none" role="img" aria-label="00 · VISÃO GERAL">
+  <defs>
+    <linearGradient id="bar-ov-pt-light" x1="0" y1="0" x2="0" y2="152" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="1198.5" height="150.5" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="1" y="24" width="3.5" height="104" rx="1.75" fill="url(#bar-ov-pt-light)"/>
+  <text x="30" y="38" fill="#0284C7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">00 · VISÃO GERAL</text>
+  <text x="30" y="68" fill="#0F172A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700">Tirando modelos de Deep Learning do notebook e levando para software em produção.</text>
+  <text x="30" y="98" fill="#334155" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">Estagiário de P,D&amp;I no SIT — SENAI Inovação e Tecnologia (FIEMG) e graduando em Ciência da Computação,</text>
+  <text x="30" y="120" fill="#475569" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400">unindo Edge AI offline e Visão Computacional a APIs .NET 10 em Clean Architecture e pipelines de NLP.</text>
+  <g transform="translate(822, 24)">
+    <rect x="0.5" y="0.5" width="112" height="104" rx="11" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="14" y="1" width="32" height="2.5" rx="1.25" fill="#0284C7"/>
+    <text x="14" y="42" fill="#0284C7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="800">SIT SENAI</text>
+    <text x="14" y="66" fill="#334155" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600">Atuação atual</text>
+    <text x="14" y="84" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">P,D&amp;I · FIEMG</text>
+  </g>
+  <g transform="translate(942, 24)">
+    <rect x="0.5" y="0.5" width="112" height="104" rx="11" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="14" y="1" width="32" height="2.5" rx="1.25" fill="#059669"/>
+    <text x="14" y="42" fill="#059669" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="800">1 ano e 5m</text>
+    <text x="14" y="66" fill="#334155" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600">Exp. prévia</text>
+    <text x="14" y="84" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">QA &amp; Suporte</text>
+  </g>
+  <g transform="translate(1062, 24)">
+    <rect x="0.5" y="0.5" width="112" height="104" rx="11" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="14" y="1" width="32" height="2.5" rx="1.25" fill="#7C3AED"/>
+    <text x="14" y="42" fill="#7C3AED" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="800">10+ Certs</text>
+    <text x="14" y="66" fill="#334155" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600">Verificadas</text>
+    <text x="14" y="84" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Cloud &amp; IA</text>
+  </g>
+</svg>
