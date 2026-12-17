@@ -45,7 +45,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Pauloama/SAM-Training"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/en/project-03-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/en/project-03-light.svg" /><img alt="03 · SAM-Training — Distributed full-stack & mobile SAM 3 fine-tuning platform" src="./assets/en/project-03-dark.svg" width="49%" /></picture></a> <a href="https://github.com/Pauloama/conflito-agendas"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/en/project-04-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/en/project-04-light.svg" /><img alt="04 · Absence & Schedule Conflict Engine — .NET 10, PostgreSQL, CLT rules engine, ADRs & React MUI" src="./assets/en/project-04-dark.svg" width="49%" /></picture></a>
+  <a href="https://github.com/Pauloama/SAM-Training"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/en/project-03-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/en/project-03-light.svg" /><img alt="03 · SAM-Training — Distributed full-stack & mobile SAM 3 fine-tuning platform" src="./assets/en/project-03-dark.svg" width="49%" /></picture></a> <a href="https://pauloama.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/en/project-04-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/en/project-04-light.svg" /><img alt="04 · Absence & Schedule Conflict Engine — Interactive Lab (.NET 10, PostgreSQL, CLT rules engine, ADRs & React MUI)" src="./assets/en/project-04-dark.svg" width="49%" /></picture></a>
 </p>
 
 <p align="center">

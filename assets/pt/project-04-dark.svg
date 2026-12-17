@@ -3,7 +3,7 @@
   <rect x="26" y="1" width="84" height="3" rx="1.5" fill="#10B981"/>
   <circle cx="31" cy="34" r="3.5" fill="#10B981"/>
   <text x="42" y="37.5" fill="#10B981" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.9">04 · SIT SENAI · API &amp; WEB EM PRODUÇÃO</text>
-  <text x="564" y="37.5" text-anchor="end" fill="#10B981" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.6">REPOSITÓRIO ↗</text>
+  <text x="564" y="37.5" text-anchor="end" fill="#10B981" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.6">LAB INTERATIVO ↗</text>
   <text x="26" y="72" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" letter-spacing="-0.2">Gestão de Ausências e Conflitos</text>
   <text x="26" y="104" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" font-weight="400">Plataforma full-stack em produção para gestão de férias e</text>
   <text x="26" y="125" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" font-weight="400">prevenção de conflitos entre profissionais críticos. ASP.NET Core</text>
